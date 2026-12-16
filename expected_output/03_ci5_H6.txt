@@ -1,0 +1,14 @@
+VII 197
+VIII 229
+IX 300
+X 423
+XI 464
+XII 589
+common complete 50
+US 8
+['Australia, Tasmania', 'Australia, Victoria', 'Austria, Tyrol', 'Belarus', 'Canada, Alberta', 'Canada, British Columbia', 'Canada, Manitoba', 'Canada, New Brunswick', 'Canada, Ontario', 'Canada, Prince Edward Island', 'Canada, Saskatchewan', 'Croatia', 'Czech Republic', 'Denmark', 'Estonia', 'France, Bas-Rhin', 'France, Calvados', 'France, Doubs', 'France, Haut-Rhin', 'France, Somme', 'France, Tarn', 'Germany, Saarland', 'Iceland', 'Ireland', 'Japan, Miyagi Prefecture', 'Japan, Osaka Prefecture', 'Latvia', 'Malta', 'New Zealand', 'Norway', 'Poland, Kielce', 'Slovenia', 'Spain, Asturias', 'Spain, Granada', 'Spain, Murcia', 'Spain, Navarra', 'Spain, Tarragona', 'Switzerland, Geneva', 'Switzerland, Valais', 'Switzerland, Vaud', 'The Netherlands', 'UK, Scotland']
+main nonUS 42 SI n 5865/42258 | 20-49 +3.60 (3.24; 3.96) | 50-84 +3.58 (3.44; 3.72) | p=0.921 | disp 1.2
+main nonUS CRC n 134886/1816797 | 20-49 +0.94 (0.72; 1.17) | 50-84 +0.57 (0.51; 0.63) | p=0.002 | disp 11.7
+incl US 50 SI n 7823/53564 | 20-49 +3.44 (3.12; 3.76) | 50-84 +3.29 (3.16; 3.41) | p=0.372 | disp 1.2
+nonUS excl DK/NO/IS/NL 38 SI n 4445/31209 | 20-49 +3.59 (3.18; 4.01) | 50-84 +3.43 (3.27; 3.59) | p=0.483 | disp 1.2
+geschrieben: /sessions/rcw-013nikmq62xeqkyi6rgiwmgd/mnt/Documents/EO_Reproduktion_Mikhail/1_daten/ci5/ci5_vii_xii_si_crc_by_registry_age.csv
